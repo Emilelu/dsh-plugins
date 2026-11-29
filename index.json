@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Emilelu DSH plugins",
+    "zh": "Emilelu 的 DSH 插件"
+  },
+  "description": {
+    "en": "Small, focused DeepSeek Harness plugins: resident-memory relief for long sessions and full-page UI zoom.",
+    "zh": "两个小而专的 DeepSeek Harness 插件：长会话常驻内存裁剪，以及整页界面缩放。"
+  },
+  "metadata": {
+    "categories": {
+      "performance": {
+        "title": {
+          "en": "Performance",
+          "zh": "性能"
+        }
+      },
+      "interface": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      }
+    },
+    "labels": {
+      "memory": {
+        "title": {
+          "en": "Memory",
+          "zh": "内存"
+        }
+      },
+      "accessibility": {
+        "title": {
+          "en": "Accessibility",
+          "zh": "可访问性"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-lean-seed",
+      "title": {
+        "en": "Lean Seed",
+        "zh": "会话历史瘦身"
+      },
+      "description": {
+        "en": "Trim old turns' stream deltas when a session is restored into memory, cutting Host heap use roughly in half for long multi-session work. The on-disk log is never modified.",
+        "zh": "恢复会话时裁掉旧轮次的逐 token 流增量，多长会话并行时常驻内存约减半；磁盘日志一字不改。"
+      },
+      "author": "Emilelu",
+      "homepage": "https://github.com/Emilelu/dsh-plugins/tree/main/packages/dsh-lean-seed",
+      "repository": {
+        "url": "https://github.com/Emilelu/dsh-plugins",
+        "directory": "packages/dsh-lean-seed"
+      },
+      "metadata": {
+        "category": "performance",
+        "keywords": [
+          "memory",
+          "session",
+          "heap",
+          "restore"
+        ],
+        "labels": [
+          "memory"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1795958724,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Emilelu/dsh-plugins.git",
+            "commit": "7a8aeee285ede142cf1dfa650920f12d8205570c",
+            "path": "packages/dsh-lean-seed"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ui-zoom",
+      "title": {
+        "en": "UI Zoom",
+        "zh": "界面缩放"
+      },
+      "description": {
+        "en": "Ctrl+= / Ctrl+- / Ctrl+0 and Ctrl+wheel page zoom, persisted per profile, with viewport, menu and tooltip fixes.",
+        "zh": "Ctrl+= / Ctrl+- / Ctrl+0 与 Ctrl+滚轮整页缩放，比例按 profile 持久化，并修正视口高度、右键菜单与 tooltip 的偏移。"
+      },
+      "icon": "packages/dsh-ui-zoom/icon.svg",
+      "author": "Emilelu",
+      "homepage": "https://github.com/Emilelu/dsh-plugins/tree/main/packages/dsh-ui-zoom",
+      "repository": {
+        "url": "https://github.com/Emilelu/dsh-plugins",
+        "directory": "packages/dsh-ui-zoom"
+      },
+      "metadata": {
+        "category": "interface",
+        "keywords": [
+          "zoom",
+          "accessibility",
+          "keyboard",
+          "ui"
+        ],
+        "labels": [
+          "accessibility"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1795958724,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Emilelu/dsh-plugins.git",
+            "commit": "7a8aeee285ede142cf1dfa650920f12d8205570c",
+            "path": "packages/dsh-ui-zoom"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
