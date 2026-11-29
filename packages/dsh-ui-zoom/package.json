@@ -1,0 +1,56 @@
+{
+  "name": "dsh-ui-zoom",
+  "version": "1.2.0",
+  "description": "Page zoom for every DSH surface: Ctrl+= / Ctrl+- / Ctrl+0 and Ctrl+wheel, persisted per profile.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "zoom",
+    "accessibility",
+    "ui"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "author": "Emilelu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Emilelu/dsh-plugins.git",
+    "directory": "packages/dsh-ui-zoom"
+  },
+  "homepage": "https://github.com/Emilelu/dsh-plugins/tree/main/packages/dsh-ui-zoom",
+  "bugs": {
+    "url": "https://github.com/Emilelu/dsh-plugins/issues"
+  }
+}

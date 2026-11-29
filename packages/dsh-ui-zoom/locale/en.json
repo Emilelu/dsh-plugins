@@ -1,0 +1,5 @@
+{
+  "title": "Display zoom",
+  "hint": "Ctrl+= in · Ctrl+- out · Ctrl+0 reset · Ctrl+wheel also works",
+  "level": "Zoom {percent}%"
+}

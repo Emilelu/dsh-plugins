@@ -1,0 +1,4 @@
+# Trim per-session resident history at resume (Host heap relief for many long sessions)
+- insert:
+    - id: lean-seed
+      name: dsh-lean-seed

@@ -1,0 +1,43 @@
+{
+  "name": "dsh-lean-seed",
+  "description": "Trim per-session resident history at agent resume (drop duplicated stream deltas and old tool-result bodies) so many long sessions can stay live without exhausting the Host heap",
+  "version": "0.3.3",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "session"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "author": "Emilelu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Emilelu/dsh-plugins.git",
+    "directory": "packages/dsh-lean-seed"
+  },
+  "homepage": "https://github.com/Emilelu/dsh-plugins/tree/main/packages/dsh-lean-seed",
+  "bugs": {
+    "url": "https://github.com/Emilelu/dsh-plugins/issues"
+  }
+}
